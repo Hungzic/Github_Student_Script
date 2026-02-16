@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kartu Pelajar Professional - Organic Typographic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            /* 
+               Palette: Deep Ocean & Coral (Organic) 
+               Professional yet vibrant
+            */
+            --primary: #0f172a;
+            /* Slate 900 */
+            --primary-light: #334155;
+            /* Slate 700 */
+            --accent: #f43f5e;
+            /* Rose 500 */
+            --accent-soft: #fda4af;
+            /* Rose 300 */
+            --bg-card: #f8fafc;
+            /* Slate 50 */
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #e2e8f0;
+        }
+
+        .card-container {
+            width: 85.6mm;
+            height: 53.98mm;
+            background: var(--bg-card);
+            border-radius: 4mm;
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        /* --- ORGANIC BACKGROUNDS --- */
+        /* A flowing wave at the bottom */
+        .wave-bg {
+            position: absolute;
+            bottom: -50%;
+            left: -10%;
+            width: 120%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 100%, var(--accent-soft), transparent 60%);
+            opacity: 0.4;
+            transform: rotate(-5deg);
+            z-index: 0;
+            filter: blur(20px);
+        }
+
+        .blob-1 {
+            position: absolute;
+            top: -20mm;
+            right: -20mm;
+            width: 60mm;
+            height: 60mm;
+            background: var(--primary);
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        /* --- CONTENT STRUCTURE --- */
+        .content {
+            position: relative;
+            z-index: 2;
+            padding: 5mm;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .header-left {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .school-label {
+            font-size: 5pt;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 0.5mm;
+        }
+
+        .school-name {
+            font-size: 9pt;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            line-height: 1;
+        }
+
+        /* Organic Pure CSS Logo */
+        .organic-logo-mark {
+            width: 8mm;
+            height: 8mm;
+            position: relative;
+        }
+
+        .leaf {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 0 70% 0 70%;
+            background: var(--accent);
+            transform: rotate(45deg);
+            opacity: 0.8;
+            mix-blend-mode: multiply;
+        }
+
+        .leaf.secondary {
+            transform: rotate(10deg) scale(0.8);
+            background: var(--primary);
+            opacity: 0.6;
+            border-radius: 70% 0 70% 0;
+        }
+
+        /* MAIN BODY - No Photo, Typography Focus */
+        .main-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 2mm;
+            position: relative;
+        }
+
+        /* Aesthetic line deco */
+        .vertical-line {
+            position: absolute;
+            left: 0;
+            top: 20%;
+            bottom: 20%;
+            width: 0.5mm;
+            background: linear-gradient(to bottom, var(--accent), transparent);
+            border-radius: 1mm;
+        }
+
+        .student-name-group {
+            margin-bottom: 3mm;
+        }
+
+        .label-small {
+            font-size: 4.5pt;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5mm;
+            display: block;
+        }
+
+        .student-name {
+            font-size: 14pt;
+            /* Large hero text */
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 0.9;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+        }
+
+        .student-details-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2mm 5mm;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .detail-value {
+            font-size: 7pt;
+            font-weight: 600;
+            color: var(--text-main);
+            border-bottom: 1px dotted rgba(0, 0, 0, 0.1);
+            padding-bottom: 0.5mm;
+        }
+
+        /* FOOTER */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* Align text and QR centers */
+            padding-top: 2mm;
+            padding-bottom: 1mm;
+            /* Lift up slightly */
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            /* The "garis" line */
+        }
+
+        .id-section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .id-number {
+            font-family: 'Courier New', monospace;
+            font-size: 9pt;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        .id-caption {
+            font-size: 4pt;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        /* QR CODE */
+        .qr-code {
+            width: 11mm;
+            /* Red size */
+            height: 11mm;
+            margin-left: auto;
+            mix-blend-mode: multiply;
+            image-rendering: pixelated;
+        }
+
+        /* Decorative circle */
+        .circle-deco {
+            position: absolute;
+            right: -5mm;
+            bottom: 10mm;
+            width: 15mm;
+            height: 15mm;
+            border: 0.5mm solid var(--accent);
+            border-radius: 50%;
+            opacity: 0.1;
+            /* opacity reduced */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card-container">
+        <!-- Backgrounds -->
+        <div class="wave-bg"></div>
+        <div class="blob-1"></div>
+        <div class="circle-deco"></div>
+
+        <div class="content">
+            <!-- Header -->
+            <div class="header">
+                <div class="header-left">
+                    <div class="school-label">STUDENT IDENTITY CARD</div>
+                    <div class="school-name" id="sch_name">INTERNATIONAL<br>HIGH SCHOOL</div>
+                </div>
+                <!-- Pure CSS Logo -->
+                <div class="organic-logo-mark">
+                    <div class="leaf"></div>
+                    <div class="leaf secondary"></div>
+                </div>
+            </div>
+
+            <!-- Main Body -->
+            <div class="main-body">
+                <div class="vertical-line"></div>
+
+                <div class="student-name-group">
+                    <span class="label-small">Student Name</span>
+                    <div class="student-name" id="val_nama">Aurelia<br>Zahra</div>
+                </div>
+
+                <div class="student-details-grid">
+                    <div class="detail-item">
+                        <span class="label-small">Date of Birth</span>
+                        <div class="detail-value" id="val_ttl">Jakarta, 15 Mar 2007</div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label-small">Valid Thru</span>
+                        <div class="detail-value">2027</div>
+                    </div>
+                    <div class="detail-item" style="grid-column: span 2;">
+                        <span class="label-small">Address</span>
+                        <div class="detail-value" id="val_address">12 Jasmine St, South Jakarta</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="id-section">
+                    <div class="id-caption">Student ID Number</div>
+                    <div class="id-number" id="val_id">9988776655</div>
+                </div>
+                <img id="qr_code" class="qr-code"
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=1234567890" alt="QR Code" />
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

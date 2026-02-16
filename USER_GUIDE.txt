@@ -1,0 +1,27 @@
+====================================
+INSTALLATION & USAGE GUIDE
+(Simple for Beginners)
+====================================
+
+REQUIREMENTS (MUST HAVE):
+1. Windows Laptop/PC (Windows 10 or 11).
+2. Stable Internet Connection.
+3. Google Chrome (Must be installed).
+4. Node.js (Required to run the program).
+
+HOW TO INSTALL NODE.JS (If not installed):
+1. Open this link: https://nodejs.org/
+2. Download the "LTS" version (Recommended for Most Users).
+3. Install it (Next > Next > Finish).
+
+HOW TO RUN THE APPLICATION:
+1. Make sure all files are extracted (do not run inside a ZIP file).
+2. Find the file named "run.bat" (Windows Batch File).
+3. Right-click "run.bat" -> "Run as Administrator" (or just double-click).
+4. Wait a moment, it will automatically install missing dependencies (DO NOT CLOSE).
+5. When asked for a "Cookie", copy-paste your GitHub cookie and press Enter.
+6. The program will run automatically to find schools, generate ID cards, and submit.
+
+NOTES:
+- If the script closes immediately, it means Node.js is not installed.
+- Do not rename any files in this folder.

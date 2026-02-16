@@ -1,0 +1,10 @@
+node_modules/
+user.json
+payload.txt
+payload.json
+result.html
+data-sekolah.json
+school-index.json
+*.log
+.DS_Store
+Thumbs.db
